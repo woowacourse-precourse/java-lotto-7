@@ -30,8 +30,6 @@ public class Lotto {
         return currentNumbers.size();
     }
     public boolean hasBonusNumber(int bonusNumber){
-        if(numbers.contains(bonusNumber))
-            return true;
-        return false;
+        return numbers.contains(bonusNumber);
     }
 }
